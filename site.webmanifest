@@ -9,13 +9,13 @@
   "theme_color": "#000000",
   "icons": [
     {
-      "src": "/dialogi-marketing-site/dialogi-icon-192.png?v=2",
+      "src": "/dialogi-marketing-site/dialogi-icon-steel-192.png?v=3",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any maskable"
     },
     {
-      "src": "/dialogi-marketing-site/dialogi-icon-512.png?v=2",
+      "src": "/dialogi-marketing-site/dialogi-icon-steel-512.png?v=3",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any maskable"
